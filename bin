@@ -1,0 +1,23 @@
+class Solution {
+public:
+    void solve(TreeNode* root, vector<int>& ans) {
+        if (root == nullptr) {
+            return;
+        }
+
+        // 1. Visit left subtree
+        solve(root->left, ans);
+
+        // 2. Visit root
+        ans.push_back(root->val);
+
+        // 3. Visit right subtree
+        solve(root->right, ans);
+    }
+
+    vector<int> inorderTraversal(TreeNode* root) {
+        vector<int> ans;
+        solve(root, ans);
+        return ans;
+    }
+};
