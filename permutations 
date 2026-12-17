@@ -22,6 +22,6 @@ public:
         }
 
         // Step 3: Reverse the remaining elements
-        reverse(nums.begin() + i + 1, nums.end());
+        reverse(nums.begin() + i + 1, nums.end())
     }
 };
