@@ -15,7 +15,7 @@ public:
                     continue;
 
                 int left = j + 1;
-                int right = n - 1;
+                int right = n - 1
 
                 while (left < right) {
                     long long sum = (long long)nums[i] + nums[j]
